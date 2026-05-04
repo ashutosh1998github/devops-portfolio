@@ -188,7 +188,7 @@ export default function Skills() {
 
       <div style={{
         display: 'grid',
-        gridTemplateColumns: isMobile ? '1fr 1fr' : 'repeat(auto-fit, minmax(240px, 1fr))',
+        gridTemplateColumns: isMobile ? '1fr' : 'repeat(auto-fit, minmax(240px, 1fr))',
         gap: isMobile ? 12 : 18,
         width: '100%', maxWidth: 1200,
       }}>
